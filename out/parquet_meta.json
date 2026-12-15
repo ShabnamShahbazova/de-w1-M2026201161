@@ -1,0 +1,140 @@
+[
+  {
+    "file": "sales_snappy.parquet",
+    "rows": 993959,
+    "row_groups": 1,
+    "size_mb": 7.62,
+    "created_by": "parquet-cpp-arrow version 26.0.1",
+    "columns": [
+      {
+        "column": "id",
+        "compression": "SNAPPY",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "1",
+        "max": "993959",
+        "null_count": 0
+      },
+      {
+        "column": "category",
+        "compression": "SNAPPY",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "aptek",
+        "max": "ərzaq",
+        "null_count": 0
+      },
+      {
+        "column": "store",
+        "compression": "SNAPPY",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "Bakı, Nərimanov",
+        "max": "Şəki",
+        "null_count": 0
+      },
+      {
+        "column": "amount",
+        "compression": "SNAPPY",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "0.13",
+        "max": "2171.78",
+        "null_count": 0
+      },
+      {
+        "column": "sold_at",
+        "compression": "SNAPPY",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "2026-01-01",
+        "max": "2026-11-28",
+        "null_count": 0
+      }
+    ]
+  },
+  {
+    "file": "sales_zstd.parquet",
+    "rows": 993959,
+    "row_groups": 1,
+    "size_mb": 4.69,
+    "created_by": "parquet-cpp-arrow version 26.0.1",
+    "columns": [
+      {
+        "column": "id",
+        "compression": "ZSTD",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "1",
+        "max": "993959",
+        "null_count": 0
+      },
+      {
+        "column": "category",
+        "compression": "ZSTD",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "aptek",
+        "max": "ərzaq",
+        "null_count": 0
+      },
+      {
+        "column": "store",
+        "compression": "ZSTD",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "Bakı, Nərimanov",
+        "max": "Şəki",
+        "null_count": 0
+      },
+      {
+        "column": "amount",
+        "compression": "ZSTD",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "0.13",
+        "max": "2171.78",
+        "null_count": 0
+      },
+      {
+        "column": "sold_at",
+        "compression": "ZSTD",
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ],
+        "min": "2026-01-01",
+        "max": "2026-11-28",
+        "null_count": 0
+      }
+    ]
+  }
+]

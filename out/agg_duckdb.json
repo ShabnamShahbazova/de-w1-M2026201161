@@ -1,0 +1,10 @@
+{
+  "student_id": "2026201161",
+  "method": "duckdb read_csv + GROUP BY",
+  "rows_read": 993959,
+  "bad_amount_rows": 2942,
+  "groups": 24,
+  "grand_total": 33008310.19,
+  "elapsed_sec": 1.257,
+  "peak_mem_mb": 32.32
+}
