@@ -1,0 +1,70 @@
+{
+  "student_id": "2026201161",
+  "source_file": "sales_2026201161.csv",
+  "rows_read": 993959,
+  "bad_amount_rows": 2942,
+  "bad_reason_counts": {
+    "decimal_comma": 2942
+  },
+  "rows_used": 993959,
+  "distinct_categories": 6,
+  "distinct_stores": 4,
+  "grand_total": 33008310.19,
+  "grand_total_str": "33008310.19",
+  "elapsed_sec": 7.194,
+  "peak_mem_mb": 0.07,
+  "current_mem_mb": 0.01,
+  "bad_samples": [
+    {
+      "line": 86,
+      "raw": "44,79",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 238,
+      "raw": "13,95",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 422,
+      "raw": "11,54",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 524,
+      "raw": "7,16",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 1093,
+      "raw": "38,68",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 2089,
+      "raw": "12,7",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 2566,
+      "raw": "1,49",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 3090,
+      "raw": "19,4",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 3226,
+      "raw": "15,03",
+      "reason": "decimal_comma"
+    },
+    {
+      "line": 3363,
+      "raw": "42,24",
+      "reason": "decimal_comma"
+    }
+  ],
+  "method": "generator + csv.reader + Decimal (no pandas)"
+}
