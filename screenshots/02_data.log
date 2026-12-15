@@ -1,0 +1,29 @@
+=== Həftə tapşırığı — addım: 02_data ===
+student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
+whoami  : enleul001\amin
+date    : 2026-12-15 09:49:31 +04:00
+os      : nt  python: 3.12.10
+------------------------------------------------------------------------------
+PS> python src/gen_w1.py 2026201161
+sales_2026201161.csv: 993959 sətir yaradıldı
+
+PS> python src/inspect_file.py
+Fayl            : sales_2026201161.csv
+Ölçü            : 39.99 MB (41,934,791 bayt)
+Sətir (başlıqla): 993,960
+Data sətri      : 993,959
+Başlıq          : ['id', 'category', 'store', 'amount', 'sold_at']
+İlk 5 sətir:
+    ['1', 'idman', 'Bakı, Nərimanov', '102.2', '2026-05-09']
+    ['2', 'aptek', 'Şəki', '20.57', '2026-09-10']
+    ['3', 'aptek', 'Gəncə', '72.71', '2026-02-24']
+    ['4', 'aptek', 'Şəki', '20.16', '2026-08-27']
+    ['5', 'oyuncaq', 'Sumqayıt', '23.07', '2026-11-12']
+DuckDB tip təxmini:
+    id         BIGINT
+    category   VARCHAR
+    store      VARCHAR
+    amount     VARCHAR
+    sold_at    DATE
+
+Naxış: `line.split(',')` ilə oxusanız 250,661 sətir (25.218%) pozulur — store sütununda vergül var.

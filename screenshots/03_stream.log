@@ -1,0 +1,33 @@
+=== Həftə tapşırığı — addım: 03_stream ===
+student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
+whoami  : enleul001\amin
+date    : 2026-12-15 09:55:38 +04:00
+os      : nt  python: 3.12.10
+------------------------------------------------------------------------------
+PS> python src/stream_agg.py
+{
+  "student_id": "2026201161",
+  "source_file": "sales_2026201161.csv",
+  "rows_read": 993959,
+  "bad_amount_rows": 2942,
+  "bad_reason_counts": {
+    "decimal_comma": 2942
+  },
+  "rows_used": 993959,
+  "distinct_categories": 6,
+  "distinct_stores": 4,
+  "grand_total": 33008310.19,
+  "grand_total_str": "33008310.19",
+  "elapsed_sec": 7.194,
+  "peak_mem_mb": 0.07,
+  "current_mem_mb": 0.01,
+  "method": "generator + csv.reader + Decimal (no pandas)"
+}
+
+PS> Get-Content out/stream_agg.csv -TotalCount 6
+category,store,total_amount
+aptek,"BakÄ±, NÉ™rimanov",1380925.71
+aptek,GÉ™ncÉ™,1373323.09
+aptek,SumqayÄ±t,1388450.57
+aptek,ÅžÉ™ki,1369976.09
+avto,"BakÄ±, NÉ™rimanov",1363811.10
