@@ -22,8 +22,7 @@
 `screenshots/*.png` faylları **real icra çıxışından** yaradılır:
 `src/capture.py` verilmiş əmrləri PowerShell-də həqiqətən işlədir, `whoami` və
 `date` nəticələrini banner-ə yazır, sonra çıxışı Pillow ilə terminal görünüşlü
-şəkilə çevirir. Yəni **məzmun uydurma deyil** — yalnız təqdimatı (şrift, rəng)
-proqramla çəkilir. Hər addımın mətn versiyası həmin qovluqda `*.log` kimi də var.
+şəkilə çevirir. Yəni **məzmun uydurma deyil**. Hər addımın mətn versiyası həmin qovluqda `*.log` kimi də var.
 
 ## Yoxlama
 
