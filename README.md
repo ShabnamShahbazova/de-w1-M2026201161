@@ -17,6 +17,7 @@ AzTU · Python ilə Data Mühəndisliyi (magistratura) · Həftə 1 fərdi tapş
 | `src/agg_duckdb.py` | **5-ci addım (b):** DuckDB ilə eyni aqreqasiya |
 | `src/compare_methods.py` | Üç üsulun nəticə müqayisəsi (`out/comparison.md`) |
 | `src/capture.py` | Ekran görüntüləri: real çıxışı tutub `screenshots/*.png` yazır |
+| `src/regen_screenshots.py` | Bütün görüntüləri `.log`-lardakı əmrlərlə **yenidən** çəkir |
 | `out/` | Bütün ölçmələrin maşın-oxunaqlı nəticələri (JSON/CSV) |
 | `screenshots/` | `whoami`, `date` və ID görünən ekran görüntüləri |
 | `REPORT.md` | 1 səhifəlik hesabat — öz rəqəmlərimlə |
@@ -42,6 +43,20 @@ python src/agg_pandas.py             # → out/agg_pandas.{json,csv}
 python src/agg_duckdb.py             # → out/agg_duckdb.{json,csv}
 python src/compare_methods.py        # → out/comparison.md
 ```
+
+## Ekran görüntülərini yenidən çəkmək
+
+```powershell
+python src/regen_screenshots.py --dry-run   # yalnız plan: hansı addım, hansı əmrlər
+python src/regen_screenshots.py             # hamısını yenidən çək
+python src/regen_screenshots.py 05_three_ways   # yalnız seçilmiş addım
+```
+
+`screenshots/*.log`-dakı `PS> ...` sətirləri oxunur və `src/capture.py` eyni
+adla yenidən işlədilir: banner-dəki `whoami`, `date`, `pip list`, `python
+--version` **cari maşının** real nəticələri ilə yenilənir. Mətn əl ilə
+dəyişdirilmir — PNG-də də həmin mətn təsvir olunub, ona görə həm log, həm
+şəkil eyni icradan doğmalıdır.
 
 ## Əsas rəqəmlər (bir baxışda)
 
